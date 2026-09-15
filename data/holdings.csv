@@ -1,0 +1,7 @@
+ticker,name,asset_class,quantity,avg_cost,currency
+PSHBK,PASHA Bank,equity,150,3.10,AZN
+BOB25,Bank of Baku Corporate Bond 2025,bond,50,98.50,AZN
+AZERCELL,Azercell Telecom,equity,80,5.40,AZN
+SOFAZ,SOFAZ-linked ETF proxy,etf,40,112.00,AZN
+CMCT,Creative Media & Community Trust (REIT),equity,25,7.85,USD
+CASH,Cash / AZN deposit,cash,5000,1.00,AZN
