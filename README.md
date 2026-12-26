@@ -1,5 +1,7 @@
 # Portfolio Analyzer
 
+[![CI](https://github.com/elmarfarajov/Portfolio-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/elmarfarajov/Portfolio-analyzer/actions/workflows/ci.yml)
+
 A lightweight Python toolkit for analyzing a multi-asset investment portfolio:
 position-level performance, risk metrics (volatility, Sharpe, Sortino,
 drawdown), and a from-scratch fixed-income yield-to-maturity (YTM) solver
