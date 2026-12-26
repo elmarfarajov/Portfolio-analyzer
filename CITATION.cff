@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Portfolio Analyzer: multi-asset portfolio risk metrics and bond YTM solver"
+authors:
+  - family-names: Farajov
+    given-names: Elmar
+license: MIT
+repository-code: "https://github.com/elmarfarajov/Portfolio-analyzer"
